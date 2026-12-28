@@ -201,6 +201,6 @@ Potential extensions include:
 
 ## Author
 
-[Your Name]
+Shruti Gawas
 
 Data Engineering | Python | SQL | Data Analytics
